@@ -4,7 +4,7 @@
 1. Search
 1. Book Page
 
-**Following is the flow of feature implementations: **
+### **Following is the flow of feature implementations: **
 **Search:** 
 1. Once a user has logged in, they should be taken to a page where they can search for a book.
 2. Users should be able to type in the ISBN number of a book, the title of a book, or the author of a book.

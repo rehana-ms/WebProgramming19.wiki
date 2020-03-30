@@ -23,4 +23,3 @@
 ### Book Page:
 1. When users click on a book from the results of the search page, they should be taken to a book page, with details about the book: its title, author, publication year, ISBN number, and any reviews that users have left for the book on your website.
 * * Here based on list of books displayed, when user performs click action. It will be redirected to new page which contains details of that particular book like ISBN, AUTHOR, TITLE.
-* * This page is a complete dynamic page.

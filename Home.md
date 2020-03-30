@@ -7,7 +7,7 @@
 ### Following is the flow of feature implementations:
 ### Search:
 1. Once a user has logged in, they should be taken to a page where they can search for a book. Users should be able to type in the ISBN number of a book, the title of a book, or the author of a book.
-* * User will redirected to dynamic page.
+
 * * Input fields for ISBN, TITLE, AUTHOR will be provided for user input.
 * * Query including there 3 inputs from user will be considered to retrieve details from database to the user.
 2. After performing the search, your website should display a list of possible matching results, or some sort of message if there were no matches. 

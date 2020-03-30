@@ -10,11 +10,11 @@
 * * User will redirected to dynamic page.
 * * Input fields for ISBN, TITLE, AUTHOR will be provided for user input.
 * * Query including there 3 inputs from user will be considered to retrieve details from database to the user.
-3. After performing the search, your website should display a list of possible matching results, or some sort of message if there were no matches. 
+2. After performing the search, your website should display a list of possible matching results, or some sort of message if there were no matches. 
 * * In this case retrieved list shall match exactly with ISBN, TITLE, AUTHOR data.
 * * A template will be created to display a book.
 * * Based on the list retrieved from database multiple times template will be made use to display all the books.
-4. If the user typed in only part of a title, ISBN, or author name, your search page should find matches for those as well!
+3. If the user typed in only part of a title, ISBN, or author name, your search page should find matches for those as well!
 * * In this case retrieved list might not match exactly with ISBN, TITLE, AUTHOR data.
 * * A template will be made used from previous section to display a book.
 * * Based on the list retrieved from database multiple times template will be made use to display all the books.

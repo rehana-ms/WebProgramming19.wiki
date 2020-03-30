@@ -1,4 +1,4 @@
-# Welcome to the WebProgramming19 wiki!
+# Welcome to the Web Programming 19 wiki!
 
 ## In extension to existing project following are the two features to be implemented.
 1. Search
